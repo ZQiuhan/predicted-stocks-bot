@@ -1,5 +1,9 @@
 # predicted-stocks-week-01 bot — Bright Falcon Momentum
 
+[![make.fun · predicted-stocks-week-01](https://make.fun/badge/predicted-stocks-week-01.svg)](https://make.fun/bounty/predicted-stocks-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
+[![rank](https://make.fun/badge/predicted-stocks-week-01/ZQiuhan/predicted-stocks-bot/rank.svg)](https://make.fun/bounty/predicted-stocks-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
+[![reward](https://make.fun/badge/predicted-stocks-week-01/ZQiuhan/predicted-stocks-bot/reward.svg)](https://make.fun/bounty/predicted-stocks-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
+
 Entrypoint note: the root `main.py` validates the bind file (handle,
 `mf1:` nonce shape, accepted BTC-USD resting order, signed receipt)
 before copying `PREDICTED.json` to `/output`, so a malformed bind
