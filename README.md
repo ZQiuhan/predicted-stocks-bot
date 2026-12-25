@@ -1,4 +1,9 @@
-# predicted-stocks-week-01 bot
+# predicted-stocks-week-01 bot — Bright Falcon Momentum
+
+Entrypoint note: the root `main.py` validates the bind file (handle,
+`mf1:` nonce shape, accepted BTC-USD resting order, signed receipt)
+before copying `PREDICTED.json` to `/output`, so a malformed bind
+fails loudly in the sandbox instead of scoring as an invalid entry.
 
 Paper-trading bot for the make.fun **predicted-stocks-week-01** competition
 on [predicted.gg](https://predicted.gg): 5 NYSE sessions, at least 10 fills,
